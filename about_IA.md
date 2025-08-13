@@ -35,7 +35,7 @@ El sesgo es inducido por la información que recibe el modelo durante el proceso
 
 ### Generar Avatares
 
-- HeyGen
+- HeyGen (Permite animar personajes y darles voz - ver proyecto)
 
 
 
